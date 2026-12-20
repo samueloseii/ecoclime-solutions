@@ -4,7 +4,7 @@
   --white: #FFFFFF;
   --stone: #F6F5F0;
   --slate: #102A36;
-  --accent: #186A72;
+  --accent: #11755D;
   --rule: #E1E4E2;
 }
 
@@ -55,14 +55,25 @@ img { display: block; max-width: 100%; }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.65rem;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
 }
 
 .brand-wordmark {
-  font-size: 1.05rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.32rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
   color: var(--ink);
+}
+
+.brand-wordmark span {
+  color: var(--accent);
 }
 
 .primary-nav {
@@ -415,6 +426,14 @@ img { display: block; max-width: 100%; }
   flex-wrap: wrap;
   gap: 1rem;
   font-size: 0.85rem;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ink);
+  font-weight: 500;
 }
 
 /* Responsive */

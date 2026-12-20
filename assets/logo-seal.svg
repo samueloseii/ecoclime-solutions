@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" role="img" aria-label="Ecoclime Solutions brand seal">
+  <defs>
+    <path id="topArc" d="M 64,200 A 136,136 0 1,1 336,200"/>
+    <path id="bottomArc" d="M 56,208 A 144,144 0 0,0 344,208"/>
+    <clipPath id="sealGlobeClip">
+      <circle cx="200" cy="200" r="88"/>
+    </clipPath>
+  </defs>
+
+  <!-- Curved serif wordmark (direct evolution of Ecoclime Africa seal) -->
+  <text fill="#13252E" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="37" letter-spacing="3.2">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">Ecoclime Solutions</textPath>
+  </text>
+
+  <!-- Signature Ecoclime equator dots -->
+  <circle cx="56" cy="200" r="9.5" fill="#13252E"/>
+  <circle cx="344" cy="200" r="9.5" fill="#13252E"/>
+
+  <!-- Refined bottom motto -->
+  <text fill="#435761" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="17.5" letter-spacing="1.6">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">Permanent · Measured · Clean Water · Global</textPath>
+  </text>
+
+  <!-- Inner refined global earth + water + mineral emblem -->
+  <g clip-path="url(#sealGlobeClip)">
+    <circle cx="200" cy="200" r="88" fill="#11755D"/>
+    <ellipse cx="200" cy="200" rx="40" ry="88" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="4.5"/>
+    <line x1="112" y1="200" x2="288" y2="200" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="3"/>
+    <path d="M 106 216 C 140 188, 170 188, 200 208 C 230 228, 260 228, 294 202" stroke="#FFFFFF" stroke-width="10.5" stroke-linecap="round" fill="none"/>
+    <path d="M 118 245 C 148 224, 176 225, 200 240 C 224 255, 252 255, 282 236" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <polygon points="200,134 226,163 200,189 174,163" fill="#FFFFFF"/>
+  </g>
+</svg>
