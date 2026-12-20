@@ -4,8 +4,8 @@ Turning legacy mines into permanent carbon sinks, restored waterways, and recove
 
 ## Founding Team
 
-- **Samuel Osei-Amponsah** — Co-Founder
 - **Vanessa Nimako** — Co-Founder
+- **Samuel Osei-Amponsah** — Co-Founder
 
 ## Local Preview
 
